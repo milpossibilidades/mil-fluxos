@@ -1,0 +1,27 @@
+# Segredos: nunca vão para o GitHub
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+secrets/
+
+# Dependências e arquivos gerados
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
